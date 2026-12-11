@@ -700,6 +700,13 @@
 			"source": "address-points",
 			"match": "349 George St",
 			"checked": "2026-11-25"
+		},
+		"1651 Sheppard Ave W|M3M 2X4": {
+			"lat": 43.74207,
+			"lon": -79.496379,
+			"source": "address-points",
+			"match": "1651 Sheppard Ave W",
+			"checked": "2026-12-11"
 		}
 	}
 }
