@@ -707,6 +707,13 @@
 			"source": "address-points",
 			"match": "1651 Sheppard Ave W",
 			"checked": "2026-12-11"
+		},
+		"195 Princes' Blvd|M6K 3C3": {
+			"lat": 43.632092,
+			"lon": -79.420898,
+			"source": "address-points",
+			"match": "195 Princes' Blvd",
+			"checked": "2026-12-16"
 		}
 	}
 }
