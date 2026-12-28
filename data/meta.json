@@ -1,9 +1,9 @@
 {
-	"generated_at": "2026-12-27T18:54:46Z",
-	"occupancy_date": "2026-12-26",
+	"generated_at": "2026-12-28T23:51:03Z",
+	"occupancy_date": "2026-12-27",
 	"package": "daily-shelter-overnight-service-occupancy-capacity",
 	"package_url": "https://open.toronto.ca/dataset/daily-shelter-overnight-service-occupancy-capacity/",
-	"package_last_refreshed": "2026-12-27 14:23:26.319757",
+	"package_last_refreshed": "2026-12-28 14:23:50.852291",
 	"package_refresh_rate": "Daily",
 	"package_is_retired": false,
 	"resources": [
@@ -55,16 +55,16 @@
 		{
 			"resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
 			"name": "Daily shelter overnight occupancy",
-			"rows": 48156,
+			"rows": 48292,
 			"first_date": "2026-01-01",
-			"last_date": "2026-12-26",
+			"last_date": "2026-12-27",
 			"schema_hash": "3a5d06d97de0944497c7004ae3c7983e10ae73dc52489dae9c6c974eb281b967",
 			"fields": 32
 		}
 	],
 	"schema_hash": "2154ca62db25e7625381b0650bb7a1f4467afde4c645ae85afe3fe6741980ea8",
-	"rows": 297260,
-	"nights": 2186,
+	"rows": 297396,
+	"nights": 2187,
 	"turnaways": {
 		"package": "central-intake-calls",
 		"resource_id": "61191143-8143-4425-bf89-2c1523961227",
@@ -75,11 +75,11 @@
 		"ok": true
 	},
 	"geocoding": {
-		"programs": 138,
-		"placed": 131,
-		"unplaced": 7,
+		"programs": 136,
+		"placed": 130,
+		"unplaced": 6,
 		"by_source": {
-			"address-points": 130,
+			"address-points": 129,
 			"nominatim": 1
 		}
 	},
